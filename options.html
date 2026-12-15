@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>DOM 3D View – Optionen</title>
+  <style>
+    body { font: 14px system-ui, sans-serif; margin: 24px; max-width: 560px; color: #222; }
+    h1 { font-size: 18px; }
+    button { padding: 6px 12px; margin-right: 8px; font: 14px system-ui, sans-serif; cursor: pointer; }
+    #status { margin: 16px 0; padding: 10px; border-radius: 6px; background: #f2f4f8; }
+    p { line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <h1>DOM 3D View – Optionen</h1>
+  <p>Mit dieser Berechtigung startet nach einem Alt+Klick auf einen Link die Zielseite automatisch in der 3D-Ansicht.
+     Dafür kann die Erweiterung auf allen Webseiten Daten lesen und ändern. Ohne Berechtigung musst du nach dem Öffnen
+     einer Seite einmal auf das Icon klicken.</p>
+  <div id="status"></div>
+  <button id="enable">Berechtigung erteilen</button>
+  <button id="disable">Berechtigung entziehen</button>
+  <script src="options.js"></script>
+</body>
+</html>
