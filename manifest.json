@@ -1,8 +1,14 @@
 {
   "manifest_version": 3,
   "name": "DOM 3D View",
-  "version": "1.7.1",
+  "version": "1.7.2",
   "description": "Zeigt Seiten als drehbare 3D-Ebenen. Text markieren, CSS ansehen und ändern, Links per Alt+Klick öffnen.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "permissions": [
     "activeTab",
     "scripting",
@@ -12,7 +18,11 @@
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "3D-DOM-Ansicht ein/aus"
+    "default_title": "3D-DOM-Ansicht ein/aus",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
   },
   "optional_host_permissions": [
     "<all_urls>"

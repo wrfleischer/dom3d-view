@@ -2,6 +2,8 @@
 
 Eine Nachbildung der früheren 3D-Ansicht der Firefox-Entwicklertools, erweitert um Inspektion und Live-Bearbeitung von CSS. Jedes Element der Seite wird als eigene Ebene dargestellt, die Ebenen liegen je nach Verschachtelungstiefe übereinander und lassen sich drehen.
 
+![DOM 3D View: Webseite als drehbare 3D-Ebenen](store/screenshot-1-3d-ansicht.png)
+
 ## Installation
 
 Die Erweiterung ist (noch) nicht im Chrome Web Store. So lädst du sie direkt aus diesem Repository:
@@ -51,6 +53,9 @@ Standardmäßig öffnet Alt+Klick die Zielseite, und du musst danach einmal auf 
 Auf der Optionsseite der Erweiterung (in `chrome://extensions` unter Details, Punkt „Optionen“) kannst du die Berechtigung „Auf allen Websites Daten lesen und ändern“ erteilen. Danach startet die 3D-Ansicht nach einem Alt+Klick automatisch auf der neuen Seite. Mit „Berechtigung entziehen“ schaltest du das wieder aus.
 
 ## Datenschutz
+
+Ausführlich: [PRIVACY.md](PRIVACY.md)
+
 
 - Keine Netzwerkaufrufe, keine Analytics, kein Remote-Code, keine Speicherung von Seiteninhalten.
 - Berechtigungen: `activeTab` und `scripting` für Icon-Klick und Ansicht, `storage` für die Vormerkung einer automatischen Öffnung nach Alt+Klick.
