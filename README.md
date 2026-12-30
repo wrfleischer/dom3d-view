@@ -14,6 +14,13 @@ Die Erweiterung ist (noch) nicht im Chrome Web Store. So lädst du sie direkt au
 3. **Entpackte Erweiterung laden** wählen und den entpackten Ordner auswählen (den, in dem `manifest.json` liegt).
 4. Nach Änderungen an den Dateien die Erweiterung über das Neuladen-Symbol aktualisieren.
 
+## Neue Versionen
+
+Auf der Optionsseite kannst du einschalten, dass die Erweiterung höchstens einmal am Tag bei GitHub nach einer neuen Version schaut. Gibt es eine, steht „Neu“ am Symbol, und auf der Optionsseite erscheint der Link. Installiert wird nichts von selbst:
+
+- **Mit Git oder GitHub Desktop:** „Pull“ ausführen, dann auf der Optionsseite „Neue Dateien laden“ anklicken.
+- **Mit ZIP:** neues ZIP herunterladen, die Dateien im bisherigen Ordner ersetzen, dann „Neue Dateien laden“ anklicken.
+
 ## Öffnen und Schließen
 
 - Icon in der Browserleiste anklicken öffnet die 3D-Ansicht der aktuellen Seite.
@@ -57,8 +64,9 @@ Auf der Optionsseite der Erweiterung (in `chrome://extensions` unter Details, Pu
 Ausführlich: [PRIVACY.md](PRIVACY.md)
 
 
-- Keine Netzwerkaufrufe, keine Analytics, kein Remote-Code, keine Speicherung von Seiteninhalten.
-- Berechtigungen: `activeTab` und `scripting` für Icon-Klick und Ansicht, `storage` für die Vormerkung einer automatischen Öffnung nach Alt+Klick.
+- Standardmäßig keine Netzwerkaufrufe, keine Analytics, kein Remote-Code, keine Speicherung von Seiteninhalten.
+- Nur wenn du die Versionsprüfung einschaltest, wird höchstens einmal am Tag die Versionsdatei von GitHub abgerufen.
+- Berechtigungen: `activeTab` und `scripting` für Icon-Klick und Ansicht, `storage` für die Vormerkung einer automatischen Öffnung nach Alt+Klick und die Einstellung der Versionsprüfung.
 - Die optionale Berechtigung „Auf allen Websites“ wird nur auf Wunsch erteilt und kann jederzeit entzogen werden.
 
 ## Einschränkungen
@@ -72,7 +80,7 @@ Ausführlich: [PRIVACY.md](PRIVACY.md)
 
 ## Mitmachen
 
-Fehler gefunden oder eine Idee? Gern als [Issue](https://github.com/wrfleischer/dom3d-view/issues) melden. Pull Requests sind willkommen: Repository forken, Änderung in einem eigenen Branch machen, Pull Request öffnen. Bitte die Grundsätze aus „Datenschutz“ beibehalten: keine Netzwerkaufrufe, kein Remote-Code, nur die nötigen Berechtigungen.
+Fehler gefunden oder eine Idee? Gern als [Issue](https://github.com/wrfleischer/dom3d-view/issues) melden. Pull Requests sind willkommen: Repository forken, Änderung in einem eigenen Branch machen, Pull Request öffnen. Bitte die Grundsätze aus „Datenschutz“ beibehalten: keine Netzwerkaufrufe außer der freiwilligen Versionsprüfung, kein Remote-Code, nur die nötigen Berechtigungen.
 
 ## Lizenz
 

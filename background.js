@@ -1,9 +1,12 @@
+importScripts("update.js");
+
 // Klick auf das Icon: 3D-Ansicht in den aktiven Tab injizieren.
 // Es werden keine Screenshots gemacht und keine Daten übertragen.
 const injectTilt = (tabId) =>
   chrome.scripting.executeScript({ target: { tabId }, files: ["tilt.js"] });
 
 chrome.action.onClicked.addListener(async (tab) => {
+  checkForUpdate();
   if (!tab.id) return;
   try {
     await injectTilt(tab.id);
@@ -37,3 +40,7 @@ chrome.tabs.onUpdated.addListener(async (tabId, changeInfo) => {
     console.warn("DOM 3D View: Automatischer Start auf dieser Seite nicht möglich.", err);
   }
 });
+
+// Versionsprüfung (nur wenn auf der Optionsseite eingeschaltet) und Hinweis am Symbol
+chrome.runtime.onStartup.addListener(() => checkForUpdate());
+chrome.runtime.onInstalled.addListener(() => showUpdateBadge());

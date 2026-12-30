@@ -6,8 +6,9 @@
   <style>
     body { font: 14px system-ui, sans-serif; margin: 24px; max-width: 560px; color: #222; }
     h1 { font-size: 18px; }
+    h2 { font-size: 16px; margin: 28px 0 0; }
     button { padding: 6px 12px; margin-right: 8px; font: 14px system-ui, sans-serif; cursor: pointer; }
-    #status { margin: 16px 0; padding: 10px; border-radius: 6px; background: #f2f4f8; }
+    #status, #updateStatus { margin: 16px 0; padding: 10px; border-radius: 6px; background: #f2f4f8; }
     p { line-height: 1.5; }
   </style>
 </head>
@@ -19,6 +20,17 @@
   <div id="status"></div>
   <button id="enable">Berechtigung erteilen</button>
   <button id="disable">Berechtigung entziehen</button>
+  <section id="updates" hidden>
+    <h2>Neue Versionen</h2>
+    <p>Wenn du das einschaltest, fragt die Erweiterung höchstens einmal am Tag bei GitHub nach, ob es eine neue Version gibt,
+       und zeigt dann „Neu“ am Symbol. Dabei wird nur die Versionsdatei abgerufen, es werden keine Daten über dich oder
+       besuchte Seiten gesendet. GitHub sieht wie bei jedem Aufruf deine IP-Adresse.</p>
+    <label><input type="checkbox" id="updateCheck"> Bei GitHub nach neuen Versionen schauen</label>
+    <div id="updateStatus" role="status"></div>
+    <button id="checkNow">Jetzt prüfen</button>
+    <button id="reload" hidden>Neue Dateien laden</button>
+  </section>
+  <script src="update.js"></script>
   <script src="options.js"></script>
 </body>
 </html>
