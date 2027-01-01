@@ -6,7 +6,11 @@ Eine Nachbildung der früheren 3D-Ansicht der Firefox-Entwicklertools, erweitert
 
 ## Installation
 
-Die Erweiterung ist (noch) nicht im Chrome Web Store. So lädst du sie direkt aus diesem Repository:
+**[DOM 3D View im Chrome Web Store installieren](https://chromewebstore.google.com/detail/fbdpippcgkmaokekkccchafcdheejmfk)**
+
+Das ist der einfachste Weg, neue Versionen installiert der Browser dann von selbst.
+
+### Alternativ: direkt aus diesem Repository
 
 0. Oben auf dieser Seite **Code → Download ZIP** wählen und das ZIP entpacken (oder `git clone https://github.com/wrfleischer/dom3d-view.git`).
 1. In Chrome, Chromium, Edge, Brave oder einem anderen Chromium-Browser `chrome://extensions` öffnen (in Edge `edge://extensions`).
@@ -15,6 +19,8 @@ Die Erweiterung ist (noch) nicht im Chrome Web Store. So lädst du sie direkt au
 4. Nach Änderungen an den Dateien die Erweiterung über das Neuladen-Symbol aktualisieren.
 
 ## Neue Versionen
+
+Bei der Installation aus dem Chrome Web Store musst du nichts tun. Alles Weitere in diesem Abschnitt gilt nur für die Installation aus dem Repository.
 
 Auf der Optionsseite kannst du einschalten, dass die Erweiterung höchstens einmal am Tag bei GitHub nach einer neuen Version schaut. Gibt es eine, steht „Neu“ am Symbol, und auf der Optionsseite erscheint der Link. Installiert wird nichts von selbst:
 
